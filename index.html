@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>TASHA Kitchen Appliances | Home Store</title>
+  <link rel="stylesheet" href="style.css">
+ <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="tasha.logo.png.png">
+
+</head>
+<body>
+<div id="loader"></div>
+<!-- NAVBAR -->
+<div class="navbar">
+<video autoplay muted loop playsinline class="logo">
+  <source src="videos/logo2.mp4.mp4" type="video/mp4">
+</video>
+ 
+
+ <!-- Navigation Links -->
+<nav>
+  <ul class="nav-links">
+
+    <li><a href="index.html">Home</a></li>
+
+    <li><a href="products.html" target="_blank">Products</a></li>
+
+   <li class="dropdown">
+  <a href="#">Categories ▼</a>
+
+ <ul class="dropdown-menu">
+  <li><a href="blenders.html">Blenders</a></li>
+  <li><a href="choppers.html">Choppers</a></li>
+  <li><a href="microwaves.html">Microwaves</a></li>
+  <li><a href="ovens.html">Ovens</a></li>
+
+  <li><a href="airfryers.html">Air Fryers</a></li>
+  <li><a href="coffeemakers.html">Coffee Makers</a></li>
+  <li><a href="kettles.html">Electric Kettles</a></li>
+  <li><a href="foodprocessors.html">Food Processors</a></li>
+  <li><a href="toasters.html">Toasters</a></li>
+  <li><a href="ricecookers.html">Rice Cookers</a></li>
+  <li><a href="sandwichmakers.html">Sandwich Makers</a></li>
+  <li><a href="electricgrills.html">Electric Grills</a></li>
+  <li><a href="handmixers.html">Hand Mixers</a></li>
+  <li><a href="deepfryers.html">Deep Fryers</a></li>
+  <li><a href="electricstoves.html">Electric Stoves</a></li>
+  <li><a href="meatgrinders.html">Meat Grinders</a></li>
+  <li><a href="slowcookers.html">Slow Cookers</a></li>
+  <li><a href="popcornmakers.html">Popcorn Makers</a></li>
+  <li><a href="oventoasters.html">Oven Toasters</a></li>
+</ul>
+
+    <li><a href="support.html" target="_blank">Support</a></li>
+    <li><a href="store.html" target="_blank">Store</a></li>
+    <li><a href="about.html" target="_blank">About</a></li>
+    <li><a href="contact.html" target="_blank">Contact</a></li>
+    <li><a href="cart.html">Cart🛒</a></li>
+
+  </ul>
+</nav>
+<div class="right-nav">
+
+  <div class="search-box">
+    <input type="text" id="searchInput" placeholder="Search appliances...">
+
+    <svg class="search-icon" viewBox="0 0 24 24">
+      <path d="M10 2a8 8 0 105.293 14.293l4.707 4.707 1.414-1.414-4.707-4.707A8 8 0 0010 2zm0 2a6 6 0 110 12A6 6 0 0110 4z"/>
+    </svg>
+  </div>
+  <div id="suggestions"></div>
+
+  <div id="cartBox">
+    Cart: <span id="cartCount">0</span> items
+  </div>
+
+</div>
+</div>
+
+<div class="hero-banner">
+
+  <video autoplay muted loop playsinline class="bg-video">
+    <source src="videos/banneranimation.mp4.mp4" type="video/mp4">
+  </video>
+
+  <div class="overlay">
+
+    <div class="hero-content">
+
+      <div class="sale-tag">TASHA KITCHEN</div>
+
+      <h1>Premium Kitchen Appliances</h1>
+
+      <h2>Best Deals Available</h2>
+
+      <p class="hero-text">
+        Upgrade your kitchen with modern, stylish and durable appliances at best prices.
+      </p>
+
+      <a href="#products" class="shop-btn">Shop Now</a>
+
+    </div>
+
+  </div>
+
+</div>
+
+<!-- Banner -->
+<div class="banner">
+  <div class="content">
+    <hr>
+  </div>
+</div>
+
+<section class="sale-banner">
+  
+  <video autoplay muted loop playsinline class="sale-video">
+    <source src="videos/sale.mp4.webm" type="video/mp4">
+    Your browser does not support video.
+  </video>
+
+  <div class="sale-text">
+    <h1>🔥 Latest Sale</h1>
+    <p>Up to 50% Off Kitchen Appliances</p>
+    <button>Shop Now</button>
+  </div>
+
+</section>
+
+<!-- SLIDER -->
+<div class="slider">
+
+  <div class="slides">
+
+    <div class="slide">
+    <img src="image/banner.png3.webp">
+    </div>
+
+    <div class="slide">
+      <img src="image/banner.png1.webp">
+    </div>
+
+    <div class="slide">
+      <img src="image/banner.png2.webp">
+    </div>
+
+  </div>
+
+</div>
+<section class="cards">
+  <h2 class="section-title">Featured Appliances</h2>
+  <div class="card-container">
+
+    <div class="card product" data-name="air fryer" data-link="air fryer.html">
+      <img src="image/airfryer2.png" style="width:100%; height:220px; object-fit:cover; border-radius:8px;">
+      <div class="info"></div>
+      <h3>Air Fryer</h3>
+      <p class="price">Rs. 18,999</p>
+      <p>Healthy cooking with less oil.</p>
+      <button onclick="addToCart('Air Fryer')">Add to Cart</button>
+    <button onclick="buyNow()">Buy Now</button>
+    </div>
+
+    <div class="card product" data-name="coffee maker" data-link="coffee maker.html">
+      <img src="image/coffeemaker.png2.webp" style="width:100%; height:220px; object-fit:cover; border-radius:8px;">
+      <div class="info"></div>
+      <h3>Coffee Maker</h3>
+      <p class="price">Rs. 18,999</p>
+      <p>Brew fresh coffee in minutes.</p>
+     <button onclick="addToCart('Coffee Maker')">Add to Cart</button>
+     <button onclick="buyNow()">Buy Now</button>
+    </div>
+
+    <div class="card product" data-name="electric kettle" data-link="electric kettle.html">
+      <img src="image/electrickettle.png" style="width:100%; height:220px; object-fit:cover; border-radius:8px;">
+      <div class="info"></div>
+      <h3>Electric Kettle</h3>
+      <p class="price">Rs. 18,999</p>
+      <p>Fast boiling kettle for daily use.</p>
+      <button onclick="addToCart('Electric Kettle')">Add to Cart</button>
+    <button onclick="buyNow()">Buy Now</button>
+    </div>
+
+    <div class="card product" data-name="food processor" data-link="food processor.html">
+      <img src="image/foodprocessor2.png" style="width:100%; height:220px; object-fit:cover; border-radius:8px;">
+      <div class="info"></div>
+      <h3>Food Processor</h3>
+      <p class="price">Rs. 18,999</p>
+      <p>Multi-purpose food processing machine.</p>
+      <button onclick="addToCart('Food Processor')">Add to Cart</button>
+     <button onclick="buyNow()">Buy Now</button>
+    </div>
+
+    <div class="card product" data-name="juicer blender" data-link="juicer blender.html">
+      <img src="image/juicerblender2.png">
+      <div class="info"></div>
+      <h3>Juicer Blender</h3>
+      <p class="price">Rs. 18,999</p>
+      <p>Make fresh juices & smoothies easily.</p>
+      <button onclick="addToCart('Juicer Blender')">Add to Cart</button>
+      <button onclick="buyNow()">Buy Now</button>
+    </div>
+
+   
+
+  </div>
+</section>
+
+
+<section class="cards" id="products">
+  <h2 class="section-title">Best Selling Products</h2>
+  <div class="card-container">
+
+    <div class="card product" data-name="blender" data-link="blender.html">
+      <img src="image/highperfomancekitchenblender.png" style="width:100%; height:220px; object-fit:cover; border-radius:8px;">
+      <div class="info"></div>
+      <h3>Blender</h3>
+      <p class="price">Rs. 18,999</p>
+      <p>High performance kitchen blender.</p>
+      <button onclick="addToCart('Blender')">Add to Cart</button>
+     <button onclick="buyNow()">Buy Now</button>
+    </div>
+
+    <div class="card product" data-name="microwave" data-link="microwave.html">
+      <img src="image/microwave2.png" style="width:100%; height:220px; object-fit:cover; border-radius:8px;">
+      <div class="info"></div>
+      <h3>Microwave</h3>
+      <p class="price">Rs. 18,999</p>
+      <p>Fast heating microwave.</p>
+      <button onclick="addToCart('Microwave')">Add to Cart</button>
+   <button onclick="buyNow()">Buy Now</button>
+    </div>
+
+    <div class="card product" data-name="toaster" data-link="toaster.html">
+      <img src="image/toaster.png">
+      <div class="info"></div>
+      <h3>Toaster</h3>
+      <p class="price">Rs. 18,999</p>
+      <p>Crispy toast maker.</p>
+      <button onclick="addToCart('Toaster')">Add to Cart</button>
+   <button onclick="buyNow()">Buy Now</button>
+    </div>
+
+  </div>
+</section>
+
+
+<section class="cards">
+  <h2 class="section-title">Popular Products</h2>
+  <div class="card-container">
+
+    <div class="card product" data-name="rice cooker" data-link="rice cooker.html">
+      <img src="image/ricecooker.png">
+      <div class="info"></div>
+      <h3>Rice Cooker</h3>
+      <p class="price">Rs. 18,999</p>
+      <p>Perfect rice cooking solution.</p>
+      <button onclick="addToCart('Rice Cooker')">Add to Cart</button>
+     <button onclick="buyNow()">Buy Now</button>
+    </div>
+
+    <div class="card product" data-name="oven toaster" data-link="oven toaster.html">
+      <img src="image/oventoaster.png">
+      <div class="info"></div>
+      <h3>Oven Toaster</h3>
+      <p class="price">Rs. 18,999</p>
+      <p>Multi-purpose baking oven.</p>
+      <button onclick="addToCart('Oven Toaster')">Add to Cart</button>
+   <button onclick="buyNow()">Buy Now</button>
+    </div>
+
+    <div class="card product" data-name="electric kettle" data-link="electric kettle.html">
+      <img src="image/electrickettle.png" style="width:100%; height:220px; object-fit:cover; border-radius:8px;">
+      <div class="info"></div>
+      <h3>Electric Kettle</h3>
+      <p class="price">Rs. 18,999</p>
+      <p>Boil water quickly & safely.</p>
+      <button onclick="addToCart('Electric Kettle')">Add to Cart</button>
+  <button onclick="buyNow()">Buy Now</button>
+    </div>
+
+    <div class="card product" data-name="chopper" data-link="chopper.html">
+      <img src="image/chopper.png" style="width:100%; height:220px; object-fit:cover; border-radius:8px;">
+      <div class="info"></div>
+      <h3>Chopper</h3>
+      <p class="price">Rs. 18,999</p>
+      <p>Fast vegetable cutting machine.</p>
+      <button onclick="addToCart('Chopper')">Add to Cart</button>
+   <button onclick="buyNow()">Buy Now</button>
+    </div>
+
+  </div>
+</section>
+
+<section class="cards">
+
+ 
+
+<section class="cards" id="categories">
+  <h2 class="section-title">Categories</h2>
+  <div class="card-container">
+
+    <!-- Cookware -->
+    <div class="card category">
+      <h3>Cookware</h3>
+      <ul>
+        <li>Cooking Pots</li>
+        <li>Cooking Pans</li>
+        <li>Frying Pans</li>
+        <li>Cookware Sets</li>
+        <li>Handis</li>
+        <li>Kadais (Karahi)</li>
+        <li>Grill Pans</li>
+        <li>Tawas</li>
+        <li>Egg Poachers</li>
+        <li>Steamers</li>
+      </ul>
+    </div>
+
+    <!-- Refrigeration -->
+    <div class="card category">
+      <h3>Refrigeration</h3>
+      <ul>
+        <li>Freezers</li>
+        <li>Refrigerators</li>
+      </ul>
+    </div>
+
+    <!-- Appliances -->
+    <div class="card category">
+      <h3>Appliances</h3>
+      <ul>
+        <li>Blenders</li>
+        <li>Bread Makers</li>
+        <li>Coffee Makers</li>
+        <li>Ice-Cream & Sorbet Makers</li>
+        <li>Electric Kettles</li>
+        <li>Food Choppers</li>
+        <li>Toasters</li>
+      </ul>
+    </div>
+
+    <!-- Food Storage -->
+    <div class="card category">
+      <h3>Food Storage</h3>
+      <ul>
+        <li>Flasks</li>
+        <li>Spice Jars</li>
+        <li>Storage Bags</li>
+        <li>Lunch Boxes</li>
+        <li>Vacuum Bottles</li>
+      </ul>
+    </div>
+
+<!-- Knives & Tools -->
+<div class="card category">
+  <h3>Knives & Tools</h3>
+  <ul>
+    <li>Kitchen Knives</li>
+    <li>Cutting Tools</li>
+    <li>Peelers</li>
+  </ul>
+</div>
+
+<!-- Laundry -->
+<div class="card category">
+  <h3>Laundry</h3>
+  <ul>
+    <li>Washing Machines</li>
+    <li>Dryers</li>
+    <li>Ironing Tools</li>
+  </ul>
+</div>
+
+<!-- Other Accessories -->
+<div class="card category">
+  <h3>Other Accessories</h3>
+  <ul>
+    <li>Kitchen Accessories</li>
+    <li>Home Accessories</li>
+  </ul>
+</div>
+
+
+  </div>
+  <section>
+  <h2>Upcoming Products</h2>
+
+  <div class="card-container">
+    <div class="card">New Blender 2026</div>
+    <div class="card">Smart Air Fryer</div>
+  </div>
+</section>
+</section>
+
+
+<!-- Support -->
+<section class="cards" id="support">
+  <h2 class="section-title">Support</h2>
+  <div class="card-container">
+    <div class="card"><h3><a href="manuals.html">Manuals</a></h3></div>
+    <div class="card"><h3><a href="tips.html">Expert Tips</a></h3></div>
+    <div class="card"><h3><a href="complain.html">Register Complaint</a></h3></div>
+    <div class="card"><h3><a href="feedback.html">Feedback</a></h3></div>
+    <div class="card"><h3><a href="contact.html">Contact</a></h3></div>
+  </div>
+</section>
+
+
+<!-- Store Locator -->
+<section class="cards" id="store">
+  <h2 class="section-title">Store Locator</h2>
+  <div class="card-container">
+    <div class="card">
+      <h3>Karachi - Main Branch</h3>
+      <p>123 Tariq Road, Karachi, Pakistan</p>
+      <p>Phone: +92-21-1234567</p>
+    </div>
+    <div class="card">
+      <h3>Lahore - Mall Road</h3>
+      <p>45 Mall Road, Lahore, Pakistan</p>
+      <p>Phone: +92-42-7654321</p>
+    </div>
+    <div class="card">
+      <h3>Islamabad - Blue Area</h3>
+      <p>78 Blue Area, Islamabad, Pakistan</p>
+      <p>Phone: +92-51-9876543</p>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- FOOTER -->
+<footer class="footer">
+
+  <div class="footer-container">
+
+    <div class="footer-box">
+      <h3>TASHA Home Store</h3>
+      <p>Your trusted kitchen appliances brand.</p>
+    </div>
+
+    <div class="footer-box">
+      <h3>Quick Links</h3>
+      <p><a href="#home">Home</a></p>
+      <p><a href="#products">Products</a></p>
+      <p><a href="#categories">Categories</a></p>
+      <p><a href="#support">Support</a></p>
+    </div>
+
+   <div class="footer-box">
+  <h3>Support</h3>
+  <p><a href="manuals.html">Manuals</a></p>
+  <p><a href="tips.html">Expert Tips</a></p>
+  <p><a href="feedback.html">Feedback</a></p>
+  <p><a href="complain.html">Register Complaint</a></p>
+  <p><a href="contact.html">Contact</a></p>
+</div>
+
+
+    <div class="footer-box">
+      <h3>Contact</h3>
+      <p>Karachi, Pakistan</p>
+      <p>Email: info@tasha.com</p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 TASHA Home Store | All Rights Reserved</p>
+  </div>
+
+</footer>
+
+
+
+<script>
+
+
+window.onload = function () {
+  document.getElementById("loader").style.display = "none";
+};
+
+
+function addToCart(product) {
+  let cart = JSON.parse(localStorage.getItem("cart")) || [];
+  cart.push(product);
+  localStorage.setItem("cart", JSON.stringify(cart));
+
+  alert(product + " added to cart 🛒");
+}
+
+
+document.addEventListener("DOMContentLoaded", function () {
+
+  const searchInput = document.getElementById("searchInput");
+  const suggestions = document.getElementById("suggestions");
+
+  const products = [
+    { name: "Blender", link: "blenders.html" },
+    { name: "Microwave", link: "microwaves.html" },
+    { name: "Toaster", link: "toasters.html" },
+    { name: "Air Fryer", link: "airfryers.html" },
+    { name: "Coffee Maker", link: "coffeemakers.html" },
+    { name: "Electric Kettle", link: "kettles.html" },
+    { name: "Food Processor", link: "foodprocessors.html" }
+  ];
+
+  // ENTER PRESS
+  searchInput.addEventListener("keydown", function (e) {
+    if (e.key === "Enter") {
+      let value = this.value.toLowerCase();
+
+      let found = products.find(p =>
+        p.name.toLowerCase().includes(value)
+      );
+
+      if (found) {
+        window.location.href = found.link;
+      } else {
+        alert("Product not found!");
+      }
+    }
+  });
+
+  // SUGGESTIONS
+  searchInput.addEventListener("input", function () {
+
+    let value = this.value.toLowerCase();
+    suggestions.innerHTML = "";
+
+    if (value === "") {
+      suggestions.style.display = "none";
+      return;
+    }
+
+    let filtered = products.filter(p =>
+      p.name.toLowerCase().includes(value)
+    );
+
+    filtered.forEach(p => {
+      let div = document.createElement("div");
+      div.textContent = p.name;
+
+      div.onclick = function () {
+        window.location.href = p.link;
+      };
+
+      suggestions.appendChild(div);
+    });
+
+    suggestions.style.display = filtered.length ? "block" : "none";
+  });
+
+});
+function buyNow() {
+  window.location.href = "cart.html";
+}
+</script>
+</body>
+</html>

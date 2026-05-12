@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Toasters - TASHA</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+<video autoplay muted loop playsinline class="logo">
+  <source src="videos/logo2.mp4.mp4" type="video/mp4">
+</video>
+  <nav>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html">Products</a></li>
+
+      <li class="dropdown">
+        <a href="#">Categories ▼</a>
+        <ul class="dropdown-menu">
+          <li><a href="blenders.html">Blenders</a></li>
+          <li><a href="choppers.html">Choppers</a></li>
+          <li><a href="microwaves.html">Microwaves</a></li>
+          <li><a href="ovens.html">Ovens</a></li>
+          <li><a href="airfryers.html">Air Fryers</a></li>
+          <li><a href="coffeemakers.html">Coffee Makers</a></li>
+          <li><a href="kettles.html">Electric Kettles</a></li>
+          <li><a href="foodprocessors.html">Food Processors</a></li>
+          <li><a href="toasters.html">Toasters</a></li>
+        </ul>
+      </li>
+
+      <li><a href="support.html">Support</a></li>
+      <li><a href="store.html">Store</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <a href="cart.html" class="cart-icon">🛒</a>
+
+  <!-- SEARCH -->
+  <div class="search-box">
+    <input type="text" id="searchInput" placeholder="Search appliances...">
+    <svg class="search-icon" viewBox="0 0 24 24">
+      <path d="M10 2a8 8 0 105.293 14.293l4.707 4.707 1.414-1.414-4.707-4.707A8 8 0 0010 2z"/>
+    </svg>
+
+    <!-- IMPORTANT -->
+    <div id="suggestions"></div>
+  </div>
+
+</div>
+
+<div style="height:100px;"></div>
+
+<!-- TITLE -->
+<section class="cards">
+  <h2 class="section-title">Toasters Collection</h2>
+</section>
+
+<!-- PRODUCTS -->
+<section class="cards">
+  <div class="card-container">
+
+    <div class="card">
+      <img src="image/2slicetoaster.png" style="width:100%; height:200px; object-fit:cover; border-radius:8px;">
+      <h3>2 Slice Toaster</h3>
+      <p>Rs. 6,999</p>
+      <button onclick="addToCart('2 Slice Toaster')">Add to Cart</button>
+      <button onclick="buyNow()">Buy Now</button>
+    </div>
+
+    <div class="card">
+      <img src="image/4slicetoaster.png" style="width:100%; height:200px; object-fit:cover; border-radius:8px;">
+      <h3>4 Slice Toaster</h3>
+      <p>Rs. 9,999</p>
+      <button onclick="addToCart('4 Slice Toaster')">Add to Cart</button>
+      <button onclick="buyNow()">Buy Now</button>
+    </div>
+
+    <div class="card">
+      <img src="image/digitaltoaster.png" style="width:100%; height:200px; object-fit:cover; border-radius:8px;">
+      <h3>Digital Toaster</h3>
+      <p>Rs. 12,999</p>
+      <button onclick="addToCart('Digital Toaster')">Add to Cart</button>
+      <button onclick="buyNow()">Buy Now</button>
+    </div>
+
+  </div>
+</section>
+
+<!-- BACK -->
+<div style="text-align:center; margin:30px;">
+  <a href="products.html">← Back to Products</a>
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+  <p>© 2026 TASHA</p>
+</div>
+
+<!-- JS -->
+<script>
+
+function addToCart(product) {
+  let cart = JSON.parse(localStorage.getItem("cart")) || [];
+  cart.push(product);
+  localStorage.setItem("cart", JSON.stringify(cart));
+  alert(product + " added to cart 🛒");
+}
+
+function buyNow() {
+  window.location.href = "cart.html";
+}
+
+document.addEventListener("DOMContentLoaded", function () {
+
+  const searchInput = document.getElementById("searchInput");
+  const suggestions = document.getElementById("suggestions");
+
+  if (!searchInput || !suggestions) return;
+
+  const products = [
+    { name: "Blender", link: "blenders.html" },
+    { name: "Microwave", link: "microwaves.html" },
+    { name: "Toaster", link: "toasters.html" },
+    { name: "Air Fryer", link: "airfryers.html" },
+    { name: "Coffee Maker", link: "coffeemakers.html" },
+    { name: "Electric Kettle", link: "kettles.html" },
+    { name: "Food Processor", link: "foodprocessors.html" }
+  ];
+
+  searchInput.addEventListener("input", function () {
+
+    let value = this.value.toLowerCase();
+    suggestions.innerHTML = "";
+
+    if (!value) {
+      suggestions.style.display = "none";
+      return;
+    }
+
+    let filtered = products.filter(p =>
+      p.name.toLowerCase().includes(value)
+    );
+
+    filtered.forEach(p => {
+      let div = document.createElement("div");
+      div.textContent = p.name;
+
+      div.onclick = function () {
+        window.location.href = p.link;
+      };
+
+      suggestions.appendChild(div);
+    });
+
+    suggestions.style.display = filtered.length ? "block" : "none";
+  });
+
+  searchInput.addEventListener("keydown", function (e) {
+    if (e.key === "Enter") {
+      let found = products.find(p =>
+        p.name.toLowerCase().includes(this.value.toLowerCase())
+      );
+
+      if (found) {
+        window.location.href = found.link;
+      } else {
+        alert("Product not found!");
+      }
+    }
+  });
+
+});
+
+</script>
+
+</body>
+</html>

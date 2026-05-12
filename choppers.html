@@ -1,0 +1,246 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Choppers - TASHA</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+<video autoplay muted loop playsinline class="logo">
+  <source src="videos/logo2.mp4.mp4" type="video/mp4">
+</video>
+  <nav>
+    <ul class="nav-links">
+
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html">Products</a></li>
+
+      <li class="dropdown">
+        <a href="#">Categories ▼</a>
+        <ul class="dropdown-menu">
+  <li><a href="blenders.html">Blenders</a></li>
+  <li><a href="choppers.html">Choppers</a></li>
+  <li><a href="microwaves.html">Microwaves</a></li>
+  <li><a href="ovens.html">Ovens</a></li>
+
+  <li><a href="airfryers.html">Air Fryers</a></li>
+  <li><a href="coffeemakers.html">Coffee Makers</a></li>
+  <li><a href="kettles.html">Electric Kettles</a></li>
+  <li><a href="foodprocessors.html">Food Processors</a></li>
+  <li><a href="toasters.html">Toasters</a></li>
+  <li><a href="ricecookers.html">Rice Cookers</a></li>
+  <li><a href="sandwichmakers.html">Sandwich Makers</a></li>
+  <li><a href="electricgrills.html">Electric Grills</a></li>
+  <li><a href="handmixers.html">Hand Mixers</a></li>
+  <li><a href="deepfryers.html">Deep Fryers</a></li>
+  <li><a href="electricstoves.html">Electric Stoves</a></li>
+  <li><a href="meatgrinders.html">Meat Grinders</a></li>
+  <li><a href="slowcookers.html">Slow Cookers</a></li>
+  <li><a href="popcornmakers.html">Popcorn Makers</a></li>
+  <li><a href="oventoasters.html">Oven Toasters</a></li>
+</ul>
+      </li>
+
+      <li><a href="support.html">Support</a></li>
+      <li><a href="store.html">Store</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+
+    </ul>
+  </nav>
+<a href="cart.html" class="cart-icon">
+  🛒 <span id="cart-count">0</span>
+</a>
+<div class="search-box">
+  <input type="text" id="searchInput" placeholder="Search appliances...">
+  <svg class="search-icon" viewBox="0 0 24 24">
+    <path d="M10 2a8 8 0 105.293 14.293l4.707 4.707 1.414-1.414-4.707-4.707A8 8 0 0010 2z"/>
+  </svg>
+  <div id="suggestions"></div>
+</div>
+
+</div>
+
+<!-- SPACE -->
+<div style="height:100px;"></div>
+
+<!-- TITLE -->
+<section class="cards">
+
+  <h2 class="section-title">Choppers Collection</h2>
+
+  <p style="text-align:center; max-width:700px; margin:0 auto 30px;">
+    Explore our powerful choppers designed for fast and easy food preparation.
+  </p>
+
+</section>
+
+
+<!-- PRODUCTS -->
+<section class="cards">
+  <div class="card-container">
+
+    <div class="card">
+      <img src="image/minichopper.png" style="width:100%; height:210px; object-fit:cover; border-radius:8px;">
+      <h3>Mini Chopper</h3>
+        <p class="price">Rs. 2,800</p>
+      <p>Perfect for vegetables cutting</p>
+      <button onclick="addToCart('Mini Chopper')">Add to Cart</button>
+      <button onclick="buyNow()">Buy Now</button>
+    </div>
+
+    <div class="card">
+      <img src="image/electricchopper.png" style="width:100%; height:200px; object-fit:cover; border-radius:8px;">
+      <h3>Electric Chopper</h3>
+      <p>Fast and powerful chopping machine</p>
+        <p class="price">Rs. 5,700</p>
+      <button onclick="addToCart('Electric Chopper')">Add to Cart</button>
+      <button onclick="buyNow()">Buy Now</button>
+    </div>
+
+    <div class="card">
+      <img src="image/foodchopper.png" style="width:100%; height:190px; object-fit:cover; border-radius:8px;">
+      <h3>Food Chopper</h3>
+      <p>Multi-purpose kitchen helper</p>
+        <p class="price">Rs. 10,000</p>
+      <button onclick="addToCart('Food Chopper')">Add to Cart</button>
+      <button onclick="buyNow()">Buy Now</button>
+    </div>
+
+    <div class="card">
+      <img src="image/heavydutychopper.png" style="width:100%; height:220px; object-fit:cover; border-radius:8px;">
+      <h3>Heavy Duty Chopper</h3>
+      <p>Best for hard vegetables & meat</p>
+      <button onclick="addToCart('Heavy Duty Chopper')">Add to Cart</button>
+      <button onclick="buyNow()">Buy Now</button>
+    </div>
+
+  </div>
+</section>
+
+</section>
+```
+
+  </div>
+
+</section>
+
+<!-- BACK -->
+<div style="text-align:center; margin: 30px;">
+  <a href="index.html" style="text-decoration:none; color:red; font-weight:bold;">
+    ← Back to Home
+  </a>
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+  <div class="footer-container">
+
+    <div class="footer-box">
+      <h3>About</h3>
+      <p>TASHA Kitchen Appliances</p>
+    </div>
+
+    <div class="footer-box">
+      <h3>Links</h3>
+      <a href="index.html">Home</a><br>
+      <a href="products.html">Products</a>
+    </div>
+
+    <div class="footer-box">
+      <h3>Contact</h3>
+      <p>Email: info@tasha.com</p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    © 2026 TASHA. All rights reserved.
+  </div>
+</div>
+<script>
+function addToCart(product) {
+  let cart = JSON.parse(localStorage.getItem("cart")) || [];
+  cart.push(product);
+  localStorage.setItem("cart", JSON.stringify(cart));
+  alert(product + " added to cart 🛒");
+}
+
+function buyNow() {
+  window.location.href = "cart.html";
+}
+
+window.onload = function () {
+  document.getElementById("loader")?.style && (document.getElementById("loader").style.display = "none");
+};
+
+document.addEventListener("DOMContentLoaded", function () {
+
+  const searchInput = document.getElementById("searchInput");
+  const suggestions = document.getElementById("suggestions");
+
+  if (!searchInput || !suggestions) return;
+
+  const products = [
+    { name: "Blender", link: "blenders.html" },
+    { name: "Microwave", link: "microwaves.html" },
+    { name: "Toaster", link: "toasters.html" },
+    { name: "Air Fryer", link: "airfryers.html" },
+    { name: "Coffee Maker", link: "coffeemakers.html" },
+    { name: "Electric Kettle", link: "kettles.html" },
+    { name: "Food Processor", link: "foodprocessors.html" }
+  ];
+
+  searchInput.addEventListener("input", function () {
+
+    let value = this.value.toLowerCase();
+    suggestions.innerHTML = "";
+
+    if (value === "") {
+      suggestions.style.display = "none";
+      return;
+    }
+
+    let filtered = products.filter(p =>
+      p.name.toLowerCase().includes(value)
+    );
+
+    filtered.forEach(p => {
+      let div = document.createElement("div");
+      div.textContent = p.name;
+
+      div.onclick = function () {
+        window.location.href = p.link;
+      };
+
+      suggestions.appendChild(div);
+    });
+
+    suggestions.style.display = filtered.length ? "block" : "none";
+  });
+
+  searchInput.addEventListener("keydown", function (e) {
+    if (e.key === "Enter") {
+      let value = this.value.toLowerCase();
+
+      let found = products.find(p =>
+        p.name.toLowerCase().includes(value)
+      );
+
+      if (found) {
+        window.location.href = found.link;
+      } else {
+        alert("Product not found!");
+      }
+    }
+  });
+
+});
+</script>
+</body>
+</html>
+```
